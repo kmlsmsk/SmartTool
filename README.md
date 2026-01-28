@@ -42,15 +42,6 @@ Bu proje "Single File Component" mantığıyla tasarlanmıştır.
 *   **CSS-in-JS:** Tüm stil dosyaları JavaScript içinde kapsüllenmiştir, dışarıdan CSS dosyası gerektirmez.
 *   **Memory Management:** "Kapat" butonuna basıldığında `worker.terminate()` fonksiyonu çağrılarak tarayıcı belleği temizlenir.
 
-## 📂 Dosya Yapısı
-
-smart-tool/
-├── smart-tool.js # Konsola yapıştırılacak ana kod
-└── README.md # Proje dökümantasyonu
-
-## 📸 Ekran Görüntüleri
-
-*(Buraya projenin çalışırken alınmış ekran görüntülerini ekleyebilirsiniz)*
 
 ## 👨‍💻 Geliştirici
 
